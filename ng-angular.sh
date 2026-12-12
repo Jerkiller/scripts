@@ -1,3 +1,8 @@
+#!/usr/bin/env bash
+# List common Angular CLI commands for project creation and development.
+# Covers version checks, local serving, builds, and code generation.
+# Replace placeholder values with the desired project or component names.
+
 # Version of Angular CLI
 ng -v
 

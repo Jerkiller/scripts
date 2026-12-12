@@ -1,3 +1,7 @@
+# Connect to Azure and retrieve the latest billing invoice.
+# Configure the tenant and subscription identifiers before running the script.
+# The usage and billing export example is documented below.
+
 Import-Module Az.Billing
 
 $TenantId = '33333333-6666-4444-aaaa-777799999999' # My Tenant

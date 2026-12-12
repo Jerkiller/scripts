@@ -1,6 +1,7 @@
 #!/bin/bash
 # Ping a list of IP addresses.
 # Copy all the logs from a list of remote servers.
+# Configure the IP list and output directories before running the script.
 
 IP_FILE="/tmp/ips" # The file with the IP addresses
 LOGFILE="/tmp/log_results"  # Where the results will be stored

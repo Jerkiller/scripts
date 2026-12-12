@@ -1,9 +1,7 @@
 #!/usr/bin/env bash
-#
-# This script was born to monitor a unix machine from being overwhelmed by the tomcat process.
-# We had a memory leak in an application and we were too lazy and in a hurry to solved the issue.
-# That's why we decided to ignore the problem and to add this monitoring script in cron.
-# If the Tomcat memory overcame a threshold, we sent a mail.
+# Monitor the memory used by the Tomcat process on a Unix machine.
+# Send an email when memory usage exceeds a configured threshold.
+# Configure the threshold and recipient before adding the script to cron.
 
 # Configuration part
 # Numbers of MegaByte which should not be passed

@@ -1,5 +1,7 @@
-# This script creates a csv file in the user desktop with a list of resources and all the product and function tags
-# Configuration part
+# Connect to Azure and export resource product and function tags to a CSV file.
+# Configure the tenant, subscription, and output path before running it.
+# Resource types that are virtual and should be excluded are listed below.
+
 $TenantId = '55555555-2222-4444-9999-ffffffffffff' # Tenant ID
 $Subscription = '55555555-2222-4444-6666-ffffffffffff' # Subscription ID
 $OutputFile = $env:systemdrive+'\users\'+$env:username+'\Desktop\tags.csv' # Where the output will be written

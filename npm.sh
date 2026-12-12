@@ -1,59 +1,62 @@
-
+#!/usr/bin/env bash
+# List common npm commands for package and dependency management.
+# Covers proxy setup, package installation, updates, and publishing.
+# Replace placeholder package names and versions before running a command.
 
 # Version of NPM
-npm –v
+npm -v
 
 # Set Proxy in npm
 npm config set proxy http://proxy.org:8080
 npm config set https-proxy http://proxy.org:8080
 
-# crea un package.json
+# Create a package.json file
 npm init --yes
 
-# installa un package
+# Install a package
 npm i packageName@version
 
-# Elenca dipendenze
+# List dependencies
 npm list
 
-# Mostra dipendenze di un pack
+# Show a package's dependencies
 npm view mongoose dependencies
 
-# Mostra cosa poss aggiorn
+# Show available updates
 npm outdated
 
-# Aggiorna minor e patch che vede in outdated
+# Update minor and patch versions reported by npm outdated
 npm update
 
-# comando per installare pack utile. I pacchetti installati con -g diventano comandi da SO. E.g. ng, npm, ncu, ...
+# Install a useful global package; global packages become system commands.
 npm i -g npm-check-updates
 
-# comando per sapere cosa c'è da aggiornare
+# Check for available updates
 ncu
 
-# comando per aggiornare le major sul package.json. Dopo occorre fare npm install.
+# Update major versions in package.json; then run npm install
 ncu -u
 
-# installa un pack utile solo in pre, non in prod
+# Install a package for development only
 npm i jshint --save-dev
 
-# unistall a package
+# Uninstall a package
 npm un packageName
 
-# cosa aggiornare globalmente su PC
+# Check globally installed packages for updates
 npm -g outdated
 
-# crea un account su npmjs
+# Create an npmjs account
 npm adduser
 
-# accede a npmjs
+# Log in to npmjs
 npm login
 
-# pubblica un pack su npmjs
+# Publish a package
 npm publish
 
-# aggiorna versione minore
+# Update the minor version
 npm version minor
 
-# install angular cli
+# Install Angular CLI
 npm install -g @angular/cli
